@@ -55,8 +55,8 @@
     <p>We grant you a personal, limited, non-exclusive, non-transferable, revocable licence to download and use the Game for your own non-commercial entertainment, subject to these Terms and the rules of the app store from which you obtained it. The Game is licensed, not sold.</p>
 
     <h2>3. Local Play, Cloud Saves, and Platform Features</h2>
-    <p>You may play PuzzleMuse locally without creating a player-facing account. Where cloud-save sync is available, the Game may use a protected account link and an internal identifier to associate eligible progress with your cloud-save record. On Android, Google Play Games Services may authenticate platform identity for supported features such as achievements. Platform identity and cloud-save identity are managed separately.</p>
-    <p>You are responsible for keeping your device and any linked platform account secure. We cannot guarantee restoration of local progress that was not successfully synced, was deleted, or became unavailable through circumstances outside our reasonable control.</p>
+    <p>You may play PuzzleMuse locally without creating a player-facing account. Where a version enables and authorizes cloud-save sync, the Game may use anonymous Firebase Authentication and an internal identifier to associate eligible progress with a Firebase Cloud Firestore record. The Game does not use your email address as your PuzzleMuse identity.</p>
+    <p>Cloud-save availability can vary by build, service configuration, and connectivity. You are responsible for keeping your device and any cloud-sync session secure. We cannot guarantee restoration of local progress that was not successfully synced, was deleted, or became unavailable through circumstances outside our reasonable control.</p>
 
     <h2>4. Virtual Items and Gems</h2>
     <p>The Game may provide virtual items, including Gems, themes, Gallery images, Story Cards, rewards, and other unlocks (collectively, "Virtual Items"). Virtual Items are a limited licence to use within PuzzleMuse. They are not personal property, have no real-world monetary value, and cannot be redeemed for cash.</p>
@@ -68,12 +68,12 @@
     </ul>
 
     <h2>5. Purchases and Refunds</h2>
-    <p>The Game may offer optional in-app purchases, including Gems and a No Ads entitlement. Purchases are processed by the applicable app store, such as Google Play, and are subject to that store's terms and refund processes as well as applicable law.</p>
-    <p>For a missing, defective, or incorrectly delivered purchase, contact us at <a href="mailto:marvenstudios.play@gmail.com">marvenstudios.play@gmail.com</a>. Refund requests are evaluated under the applicable app-store policy, our support process, and applicable law. If a purchase is refunded, reversed, or charged back, we may remove the associated Virtual Items or entitlement where permitted by law.</p>
+    <p>Current beta and Internal testing builds use local mock purchase behavior. They do not process a live payment, create a verified purchase entitlement, or provide a right to a refund. A future version may offer optional in-app purchases, including Gems and a No Ads entitlement. If that occurs, purchases will be processed by the applicable app store, such as Google Play, and will be subject to that store's terms and refund processes as well as applicable law.</p>
+    <p>For a missing, defective, or incorrectly delivered live purchase, contact us at <a href="mailto:marvenstudios.play@gmail.com">marvenstudios.play@gmail.com</a>. Refund requests are evaluated under the applicable app-store policy, our support process, and applicable law. If a live purchase is refunded, reversed, or charged back, we may remove the associated Virtual Items or entitlement where permitted by law.</p>
 
     <h2>6. Voluntary Rewarded Ads</h2>
-    <p>Where available, PuzzleMuse may offer voluntary rewarded ads for in-game benefits, such as a Hint, Heart Revive, Gems, or Streak Grace. Viewing an ad is always your choice. Ad availability is not guaranteed, and normal gameplay remains available when an ad cannot be shown.</p>
-    <p>A reward is granted only after the applicable ad provider confirms successful completion. Do not attempt to manipulate, automate, interfere with, or fraudulently obtain ad views or rewards.</p>
+    <p>Where a build includes them, PuzzleMuse may offer voluntary rewarded ads for in-game benefits, such as a Hint, Heart Revive, Gems, or Streak Grace. Viewing a real ad is always your choice. Ad availability is not guaranteed, and normal gameplay remains available when an ad cannot be shown. Internal testing builds may use official Google test ads, while the current player beta uses local mock rewards rather than real advertising.</p>
+    <p>For a provider-served ad, a reward is granted only after the applicable ad provider confirms successful completion. Mock rewards in testing builds are simulated local gameplay behavior and have no monetary value. Do not attempt to manipulate, automate, interfere with, or fraudulently obtain ad views or rewards.</p>
 
     <h2>7. Fair Play and Acceptable Use</h2>
     <p>You must not:</p>
@@ -87,20 +87,20 @@
 
     <h2>8. Our Content and AI-Assisted Visual Assets</h2>
     <p>PuzzleMuse, including its game content, branding, software, audio, artwork, text, and visual design, is owned by Marven Studios or its licensors and is protected by applicable intellectual-property laws. Certain visual assets in PuzzleMuse may be created or enhanced using AI-assisted tools.</p>
-    <p>You may share unlocked Daily Puzzle Story Cards using the share options provided by your device. This does not give you ownership of our underlying intellectual property or permission to use PuzzleMuse content commercially without our written permission.</p>
+    <p>You may share a completed final Daily Puzzle Story Card using the share options provided by your device. This does not give you ownership of our underlying intellectual property or permission to use PuzzleMuse content commercially without our written permission.</p>
 
     <h2>9. Third-Party Services</h2>
-    <p>The Game may work with third-party services, including Google Play, Google Play Games Services, Firebase, GameAnalytics, and advertising providers. Your use of those services may also be subject to their own terms and privacy policies. We are not responsible for third-party services that we do not control.</p>
+    <p>Depending on the version and choices you make, the Game may work with Google Play, Firebase Authentication, Firebase Cloud Firestore, Firebase Crashlytics, GameAnalytics, Google AdMob, Google User Messaging Platform, and other app-store or advertising providers. Your use of those services may also be subject to their own terms and privacy policies. We are not responsible for third-party services that we do not control.</p>
 
     <h2>10. Availability, Updates, and Changes</h2>
-    <p>We may update, maintain, modify, suspend, or discontinue features of PuzzleMuse when reasonably necessary for security, legal compliance, operations, or game improvement. We will not intentionally remove paid entitlements without a lawful basis or appropriate remedy where required by applicable law.</p>
+    <p>We may update, maintain, modify, suspend, or discontinue features of PuzzleMuse when reasonably necessary for security, legal compliance, operations, or game improvement. Pre-release and Internal testing features, including mock purchases, mock rewards, and test ads, may change or be unavailable without notice. We will not intentionally remove paid entitlements from a live purchase release without a lawful basis or appropriate remedy where required by applicable law.</p>
 
     <h2>11. Disclaimers and Limitation of Liability</h2>
     <p>To the extent permitted by applicable law, PuzzleMuse is provided on an "as is" and "as available" basis. We do not guarantee uninterrupted, error-free, or fully secure operation. Nothing in these Terms excludes or limits rights or liability that cannot legally be excluded or limited.</p>
     <p>To the extent permitted by applicable law, Marven Studios will not be liable for indirect, incidental, special, consequential, or punitive damages arising from your use of, or inability to use, the Game.</p>
 
     <h2>12. Suspension or Termination</h2>
-    <p>We may suspend or terminate access to the Game or relevant services where we reasonably believe there has been fraud, abuse, a security risk, a violation of these Terms, or a legal requirement. You may stop using the Game at any time and may erase eligible cloud-save data through the in-game Settings or by contacting us.</p>
+    <p>We may suspend or terminate access to the Game or relevant services where we reasonably believe there has been fraud, abuse, a security risk, a violation of these Terms, or a legal requirement. You may stop using the Game at any time and may clear local data through the in-game Start Over option. To request deletion of eligible cloud-save data, contact us.</p>
 
     <h2>13. Governing Law</h2>
     <p>These Terms are governed by the laws of India, without regard to conflict-of-law principles. This does not remove any consumer protection rights that apply to you under mandatory law in your country of residence.</p>

@@ -54,48 +54,50 @@
     <h2>2. Information We Process</h2>
     <p>We process only the information needed to operate, improve, secure, and support the Game. Depending on the features you use, this may include:</p>
     <ul>
-      <li><strong>Game progress and settings:</strong> puzzle progress, unlocked Gallery images and Story Cards, gameplay preferences, settings, rewards, and related save data.</li>
-      <li><strong>Cloud-save account data:</strong> an internal identifier used to associate your cloud-save record with your game account. On Android, Google Play Games Services may provide platform identity for supported game features. We do not use or display your email address as your PuzzleMuse account identity.</li>
-      <li><strong>Usage and analytics data:</strong> limited gameplay and navigation events, such as level starts, completions, failures, restarts, hint use, tutorial completion, and screen views. We use bounded technical and game-state fields and do not send puzzle solutions, free-form text, save-file contents, or authentication data in gameplay analytics.</li>
-      <li><strong>Diagnostics data:</strong> crash reports and limited context needed to diagnose problems, including app version, build type, device and operating-system information, current game mode, current screen, and technical crash details.</li>
-      <li><strong>Privacy choices:</strong> diagnostics and advertising consent choices, where those features are available.</li>
-      <li><strong>Support communications:</strong> information you choose to include when you email us, including requests to delete cloud-save data.</li>
+      <li><strong>Game progress and settings:</strong> puzzle progress, unlocked Gallery images and Story Cards, gameplay preferences, rewards, reminder settings, and related save data. This can include the display name, avatar, and Focus Badge title that you choose in your profile.</li>
+      <li><strong>Cloud-save data, where enabled:</strong> an anonymous Firebase Authentication identifier and an eligible cloud-save record stored in Firebase Cloud Firestore. We do not use or display your email address as your PuzzleMuse identity.</li>
+      <li><strong>Usage and analytics data, if you enable Game Stats:</strong> limited gameplay and navigation events, such as level starts, completions, failures, restarts, hint use, tutorial completion, and screen views. We use bounded technical and game-state fields and do not send puzzle solutions, free-form text, save-file contents, or authentication data in gameplay analytics.</li>
+      <li><strong>Diagnostics data, if you enable Crash Reports:</strong> crash reports and limited context needed to diagnose problems, including app version, build type, device and operating-system information, current game mode, current screen, and technical crash details.</li>
+      <li><strong>Privacy and notification choices:</strong> your saved choices for Game Stats, Crash Reports, advertising privacy controls where a build includes real ads, and the optional Daily reminder.</li>
+      <li><strong>Support communications:</strong> information you choose to include when you send us an email, including a bug-report description, reproduction steps, expected result, app version, build, current screen, or a request concerning cloud-save data.</li>
     </ul>
 
     <h2>3. Information We Do Not Collect Through the Game</h2>
-    <p>PuzzleMuse does not allow players to upload images, files, text, chat messages, or other user-generated content. We do not ask for precise location, contacts, photos, microphone access, or camera access to operate the Game.</p>
+    <p>PuzzleMuse does not provide in-game chat, public profiles, or a way to publish player-created images, files, or other content. You may enter a display name that is stored with your save data, or draft a bug report before choosing to send it through your own email app. We do not ask for precise location, contacts, photos, microphone access, or camera access to operate the Game.</p>
 
     <h2>4. How We Use Information</h2>
     <ul>
-      <li>Provide local and cloud-save functionality, including restoring eligible progress.</li>
+      <li>Provide local play and, where enabled, cloud-save functionality for eligible progress.</li>
       <li>Operate the Game, maintain unlocked Gallery content, and apply player settings.</li>
-      <li>Understand game performance and improve gameplay through aggregated analytics.</li>
-      <li>Diagnose, investigate, and fix crashes, errors, security issues, and abuse.</li>
+      <li>Understand game performance and improve gameplay through Game Stats when you enable that option.</li>
+      <li>Diagnose, investigate, and fix crashes, errors, security issues, and abuse through Crash Reports when you enable that option.</li>
       <li>Apply privacy choices and respond to support, deletion, and other requests.</li>
-      <li>When available, provide voluntary rewarded advertisements without making normal gameplay dependent on an ad.</li>
+      <li>Schedule the optional local Daily reminder on your Android device, when you enable notifications and grant the required Android permission.</li>
+      <li>Perform bounded technical connectivity checks so that network-only features can fail safely when the internet connection cannot be verified.</li>
+      <li>When a build includes real ads, provide voluntary rewarded advertisements without making normal gameplay dependent on an ad.</li>
     </ul>
 
     <h2>5. Service Providers and Sharing</h2>
     <p>We use trusted service providers to operate specific features. They process information under their own terms and privacy policies:</p>
     <ul>
-      <li><strong>Google Firebase:</strong> Firebase Authentication, Cloud Firestore cloud saves, Cloud Storage game content, and Crashlytics diagnostics.</li>
-      <li><strong>GameAnalytics:</strong> gameplay analytics and Remote Config settings.</li>
-      <li><strong>Google Play Games Services:</strong> supported Android platform features, including account-related game identity and achievements when implemented.</li>
-      <li><strong>Google AdMob and User Messaging Platform:</strong> voluntary rewarded ads and privacy-choice management when advertising is introduced.</li>
+      <li><strong>Google Firebase:</strong> anonymous Firebase Authentication and Cloud Firestore for cloud saves when that feature is enabled, plus Firebase Crashlytics when you enable Crash Reports.</li>
+      <li><strong>GameAnalytics:</strong> gameplay analytics when you enable Game Stats, and Remote Config settings when that service is active for a build.</li>
+      <li><strong>Google AdMob and User Messaging Platform:</strong> privacy-choice management and real voluntary ads only in builds that include those services. Internal testing builds may use Google test ads; the current player beta uses local mock rewards and does not initialize real AdMob or UMP services.</li>
       <li><strong>Google Play and future app stores:</strong> distribution, purchases when offered, and platform services.</li>
     </ul>
     <p>We may also disclose information where required by law, to protect rights and security, or as part of a business transfer permitted by law.</p>
+    <p>When Android cannot provide a validated network status, the Game may make a small number of technical connectivity requests to public connectivity-check services. Those requests do not include gameplay or save-file contents, although the service receiving a request may process ordinary network information such as an IP address.</p>
 
     <h2>6. Advertising</h2>
-    <p>PuzzleMuse does not use personalized advertising at launch. When voluntary rewarded ads are available, we may show non-personalized or limited advertisements. Advertising partners may process limited information needed to deliver, measure, secure, and prevent fraud in connection with advertisements, subject to applicable law and your privacy choices.</p>
-    <p>Where required, we use privacy and consent controls that let you review or change relevant choices. Advertising availability is optional and does not prevent normal gameplay when an ad cannot be shown.</p>
+    <p>Some pre-release and Internal testing builds may use Google test ads. The current player beta uses local mock rewards and does not initialize real advertising services. A future build that includes real voluntary rewarded ads may use Google AdMob and the Google User Messaging Platform. The advertising mode, available privacy choices, and data processing depend on the build, region, applicable law, and the then-current Google configuration.</p>
+    <p>Where required, a real-ad build will provide Google privacy and consent controls that let you review or change relevant choices. Advertising availability is optional and does not prevent normal gameplay when an ad cannot be shown. We do not provide an in-game control that uses your PuzzleMuse profile or save data to target advertisements.</p>
 
     <h2>7. Sharing to Social Media</h2>
-    <p>You may choose to share an unlocked Daily Puzzle Story Card using social-media or other apps installed on your device. This sharing is initiated by you. PuzzleMuse does not automatically post on your behalf, access your social-media account, or control how the selected third-party service handles the shared content.</p>
+    <p>After completing the final part of a Daily Puzzle Story, you may choose to share a generated Story Card image and caption using social-media or other compatible apps installed on your device. The image is created in app-private cache storage and is shared through Android's system chooser. PuzzleMuse does not automatically post on your behalf, access your social-media account, or control how the selected third-party service handles the shared content.</p>
 
     <h2>8. Data Storage, Retention, and Deletion</h2>
-    <p>Game data may be stored locally on your device and, when cloud-save sync is enabled, in our Firebase services. We retain information for as long as reasonably necessary to provide the Game, maintain security, comply with legal obligations, resolve disputes, and enforce our agreements.</p>
-    <p>You can permanently erase eligible cloud-save and account data from the in-game Settings. You may also request deletion by emailing <a href="mailto:marvenstudios.play@gmail.com">marvenstudios.play@gmail.com</a>. Some limited information may remain in backups, security logs, aggregated analytics, or service-provider records for a limited period where necessary for lawful operational purposes.</p>
+    <p>Game data is stored locally on your device and, when cloud-save sync is enabled, in Firebase Cloud Firestore. Generated Story Card images may remain in app-private cache storage until the Game or Android clears them; the sharing feature retains only a small bounded number of recent images. We retain information for as long as reasonably necessary to provide the Game, maintain security, comply with legal obligations, resolve disputes, and enforce our agreements.</p>
+    <p>The in-game Start Over option permanently clears local Game data from that device. It does not currently delete a cloud-save record or anonymous Firebase Authentication record. You may request deletion of eligible cloud-save data by emailing <a href="mailto:marvenstudios.play@gmail.com">marvenstudios.play@gmail.com</a>. Some limited information may remain in backups, security logs, aggregated analytics, crash-report records, or service-provider records for a limited period where necessary for lawful operational purposes.</p>
 
     <h2>9. International Processing</h2>
     <p>PuzzleMuse is offered to a global audience. Our service providers may process information in countries other than the country where you live. We use services and safeguards intended to support lawful international processing.</p>
@@ -104,7 +106,7 @@
     <p>PuzzleMuse is intended for players aged 13 and older and is not designed for or directed at children. We do not knowingly collect personal information from children under 13. If you believe a child has provided us personal information, contact us so that we can review and take appropriate action.</p>
 
     <h2>11. Security</h2>
-    <p>We use reasonable technical and organizational measures designed to protect information. No system can guarantee absolute security, so please keep your device and any linked platform account secure.</p>
+    <p>We use reasonable technical and organizational measures designed to protect information. No system can guarantee absolute security, so please keep your device and any cloud-sync session secure.</p>
 
     <h2>12. Changes to This Privacy Policy</h2>
     <p>We may update this Privacy Policy when the Game, our services, or legal requirements change. We will post the updated version here and revise the effective date. Where required, we will provide additional notice or request consent.</p>
